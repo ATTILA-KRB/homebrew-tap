@@ -1,6 +1,7 @@
 # ATTILA-KRB Homebrew tap
 
 ```sh
+brew trust attila-krb/tap
 brew install --cask attila-krb/tap/bar27
 ```
 
