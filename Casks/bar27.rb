@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "bar27" do
-  version "0.5.1"
-  sha256 "248f1e95cf38ee1dec242660e019e5a5123dc8887db14a1f088601392ee484e0"
+  version "0.5.2"
+  sha256 "82a9179d82424fe2e7003f43ec18c32ab27471509efbb3d1f415bd75b998bae4"
 
   url "https://github.com/ATTILA-KRB/bar27/releases/download/v#{version}/Bar27-#{version}.dmg"
   name "Bar27"
